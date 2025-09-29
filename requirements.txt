@@ -1,0 +1,5 @@
+pytest==8.4.2
+selene==2.0.0rc9
+reportlab==4.4.4
+openpyxl==3.2.0b1
+pypdf==6.1.1
